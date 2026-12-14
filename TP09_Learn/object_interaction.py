@@ -39,3 +39,12 @@ post.like()
 
 print(user.username)
 print(post.display())
+
+'''
+Explaination
+- The User class represent a user
+- The Post class represent a post
+- A user can create multiple posts
+- Each post stores its own content and number of likes 
+- The User object stores references to its Post objects
+'''
